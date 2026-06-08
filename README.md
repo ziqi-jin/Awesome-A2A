@@ -85,7 +85,7 @@ Agent2Agent (A2A) Protocol is an open standard introduced by Google in April 202
 
 ## Community Projects
 ### Open Source Projects
-*Coming soon as the protocol is newly released*
+- [TWZRD Agent Intel](https://intel.twzrd.xyz) - Trust scoring MCP server for AI agent wallets on Solana. Verify agent identity and on-chain reputation before x402 micropayments. Free tools: score_agent, preflight_check; paid: get_trust_receipt (x402).
 
 ### Case Studies
 *Coming soon as the protocol is newly released*
