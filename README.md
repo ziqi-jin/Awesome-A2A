@@ -82,6 +82,7 @@ Agent2Agent (A2A) Protocol is an open standard introduced by Google in April 202
 ### Testing Tools
 -  todo [A2A Test Suite](https://github.com/google/a2a-protocol/tree/main/tools/test-suite) - Comprehensive testing framework
 -  todo [Performance Benchmarking Tools](https://github.com/google/a2a-protocol/tree/main/tools/benchmark) - Measure and compare performance
+- [HostDeFi](https://hostdefi.com/) - DEX front-end with a live A2A agent card (/.well-known/agent.json): agents can scan tokens (A+–F safety grades), price swaps and pay per call in USDC via x402.
 
 ## Community Projects
 ### Open Source Projects
