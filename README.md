@@ -57,7 +57,7 @@ Agent2Agent (A2A) Protocol is an open standard introduced by Google in April 202
 - [Semantic Kernel A2A](https://github.com/kimtth/a2a-protocol-semantic-kernel) - Implementation of A2A using Microsoft's Semantic Kernel.
 
 ### Live Agents & Servers
-- [Chroma Audio Suite A2A Agent](https://chroma-cdn.chromaaudio.workers.dev/.well-known/agent.json) - Live zero-auth A2A agent card & JSON-RPC endpoint for searching, pricing, quoting, and SHA-256 verifying 24 native Windows VST3/VST2 audio plugins and macOS AUv2 beta.
+- [Chroma Audio Suite A2A Agent](https://chroma-cdn.chromaaudio.workers.dev/.well-known/agent.json) - Live zero-auth A2A agent card & JSON-RPC endpoint for searching, pricing, quoting, and SHA-256 verifying 25 native Windows VST3/VST2 plugins and 12 Universal macOS AUv2/VST3 builds (5 permanently free, $5 Indie Mix Pack, $15 Complete Suite, zero iLok).
 
 ## Tutorials & Guides
 ### Getting Started
