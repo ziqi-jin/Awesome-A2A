@@ -51,6 +51,7 @@ Agent2Agent (A2A) Protocol is an open standard introduced by Google in April 202
 -  todo [Reference Implementation](https://github.com/google/A2A/tree/main/samples) - Example implementations
 
 ### Community Implementations
+- **[TxGuard](https://github.com/idioma/txguard)** - Pre-sign transaction, EIP-712 signature, and token honeypot firewall for Web3 AI agents across 12 EVM chains + Solana with live A2A JSON-RPC 2.0 (POST /a2a), Agent Card (/.well-known/agent-card.json), and x402 v0.1 payment extension.
 - [Python A2A](https://github.com/themanojdesai/python-a2a) - A powerful, easy-to-use library for implementing Google's A2A protocol in Python.
 - [NestJS A2A](https://github.com/thestupd/nestjs-a2a) - A NestJS library for implementing Google's A2A protocol.
 - [A2A Go](https://github.com/TheApeMachine/a2a-go) - A reference Go implementation of the A2A protocol.
